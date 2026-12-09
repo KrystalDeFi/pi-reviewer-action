@@ -1,5 +1,7 @@
 # pi-reviewer-action
 
+> **This repo is frozen.** The action now lives in `KrystalDeFi/ci-workflows`, under `actions/pi-reviewer`. No changes are made here; this copy stays only for the workflows that still point at it.
+
 A reusable GitHub Action that runs the [`pi-coding-agent`](https://www.npmjs.com/package/@mariozechner/pi-coding-agent) CLI against a pull request to perform code review. The agent uses the `gh` CLI to fetch the PR diff and post review comments; this action is a thin shell around `pi --print`.
 
 ## Usage
